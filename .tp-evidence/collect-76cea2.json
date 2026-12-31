@@ -1,0 +1,11 @@
+{
+  "team_tag": "76cea2",
+  "team_seed_prefix": "76cea2ae54fa1d8c",
+  "team_port": 8114,
+  "collected_at_utc": "2026-12-31T10:28:07Z",
+  "deadline_paris": "2027-01-03 23:59:59",
+  "git_head": "38a79afae2462be44cb6e15a54dd2b572bd99df7",
+  "issue_count": 7,
+  "check_summary": {"modules":{"M01":true,"M02":true,"M03":true,"M04":true,"M05":true,"M06":true,"M07":true,"M08":false,"M09":false},"passed":7,"checked":9,"score":21.0,"max":30.0},
+  "fingerprint_sha256": "db71a7b419aa3602df0854b27e94442c6c3be6c9df6e6d4e35dbc33cacb82712"
+}
